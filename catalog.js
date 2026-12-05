@@ -7640,7 +7640,8 @@ window.CATALOG = [
     "id": "sesame-street-full-series-and-pilot",
     "tags": [
       "kids"
-    ]
+    ],
+    "poster": "https://static.tvmaze.com/uploads/images/original_untouched/597/1494633.jpg"
   },
   {
     "title": "Sesame Street: Seasons 1-5 (1969-1974)",
@@ -7648,7 +7649,8 @@ window.CATALOG = [
     "id": "select-sesame-street-episodes-season-1-to-5-1969-to-1974",
     "tags": [
       "kids"
-    ]
+    ],
+    "poster": "https://static.tvmaze.com/uploads/images/original_untouched/597/1494633.jpg"
   },
   {
     "title": "Pingu",
@@ -7656,7 +7658,8 @@ window.CATALOG = [
     "id": "Pingu_Season_1to6",
     "tags": [
       "kids"
-    ]
+    ],
+    "poster": "https://static.tvmaze.com/uploads/images/original_untouched/25/63991.jpg"
   },
   {
     "title": "Thomas the Tank Engine & Friends Series 1-5",
@@ -7664,7 +7667,8 @@ window.CATALOG = [
     "id": "thomas-the-tank-engine-friends-the-complete-series-1-5-1984-98",
     "tags": [
       "kids"
-    ]
+    ],
+    "poster": "https://static.tvmaze.com/uploads/images/original_untouched/24/61753.jpg"
   },
   {
     "title": "Allegra's Window",
@@ -7672,7 +7676,8 @@ window.CATALOG = [
     "id": "allegras-window-complete-series",
     "tags": [
       "kids"
-    ]
+    ],
+    "poster": "https://static.tvmaze.com/uploads/images/original_untouched/200/501529.jpg"
   },
   {
     "title": "Little Bill",
@@ -7680,7 +7685,8 @@ window.CATALOG = [
     "id": "little-bill-complete-series",
     "tags": [
       "kids"
-    ]
+    ],
+    "poster": "https://static.tvmaze.com/uploads/images/original_untouched/437/1094756.jpg"
   },
   {
     "title": "Angelina Ballerina",
@@ -7688,7 +7694,8 @@ window.CATALOG = [
     "id": "angelina-ballerina-classic-complete-series",
     "tags": [
       "kids"
-    ]
+    ],
+    "poster": "https://static.tvmaze.com/uploads/images/original_untouched/356/890952.jpg"
   },
   {
     "title": "JoJo's Circus",
@@ -7696,7 +7703,8 @@ window.CATALOG = [
     "id": "jojos-circus",
     "tags": [
       "kids"
-    ]
+    ],
+    "poster": "https://static.tvmaze.com/uploads/images/original_untouched/262/655167.jpg"
   },
   {
     "title": "Theodore Tugboat",
@@ -7712,7 +7720,8 @@ window.CATALOG = [
     "id": "darkwing-duck-1991_202601",
     "tags": [
       "kids"
-    ]
+    ],
+    "poster": "https://static.tvmaze.com/uploads/images/original_untouched/22/55234.jpg"
   },
   {
     "title": "TaleSpin",
@@ -7720,7 +7729,8 @@ window.CATALOG = [
     "id": "tale-spin-1990-complete-series",
     "tags": [
       "kids"
-    ]
+    ],
+    "poster": "https://static.tvmaze.com/uploads/images/original_untouched/30/75788.jpg"
   },
   {
     "title": "Wacky Races",
@@ -7728,7 +7738,8 @@ window.CATALOG = [
     "id": "wacky-races-complete-series",
     "tags": [
       "kids"
-    ]
+    ],
+    "poster": "https://static.tvmaze.com/uploads/images/original_untouched/290/725522.jpg"
   },
   {
     "title": "The Archie Show",
@@ -7736,7 +7747,8 @@ window.CATALOG = [
     "id": "The_Archie_Show_1968_Complete",
     "tags": [
       "kids"
-    ]
+    ],
+    "poster": "https://static.tvmaze.com/uploads/images/original_untouched/469/1173789.jpg"
   },
   {
     "title": "Peabody's Improbable History",
@@ -7760,7 +7772,8 @@ window.CATALOG = [
     "id": "pac-man-complete-series-1982",
     "tags": [
       "kids"
-    ]
+    ],
+    "poster": "https://static.tvmaze.com/uploads/images/original_untouched/34/86329.jpg"
   },
   {
     "title": "Rainbow Brite",
@@ -7768,7 +7781,8 @@ window.CATALOG = [
     "id": "rainbow-brite-complete-vhs-set",
     "tags": [
       "kids"
-    ]
+    ],
+    "poster": "https://static.tvmaze.com/uploads/images/original_untouched/67/169661.jpg"
   },
   {
     "title": "Teen Titans",
@@ -7776,7 +7790,8 @@ window.CATALOG = [
     "id": "teen-titans-complete-series_202607_202607",
     "tags": [
       "kids"
-    ]
+    ],
+    "poster": "https://static.tvmaze.com/uploads/images/original_untouched/6/15290.jpg"
   },
   {
     "title": "Chowder",
@@ -7784,7 +7799,8 @@ window.CATALOG = [
     "id": "chowder-the-complete-series_202606",
     "tags": [
       "kids"
-    ]
+    ],
+    "poster": "https://static.tvmaze.com/uploads/images/original_untouched/6/16507.jpg"
   },
   {
     "title": "Atomic Betty",
@@ -7792,7 +7808,8 @@ window.CATALOG = [
     "id": "atomicbettycompleteseries",
     "tags": [
       "kids"
-    ]
+    ],
+    "poster": "https://static.tvmaze.com/uploads/images/original_untouched/62/157386.jpg"
   },
   {
     "title": "Kid vs. Kat",
@@ -7800,7 +7817,8 @@ window.CATALOG = [
     "id": "kid-vs-kat-the-complete-series",
     "tags": [
       "kids"
-    ]
+    ],
+    "poster": "https://static.tvmaze.com/uploads/images/original_untouched/24/62368.jpg"
   },
   {
     "title": "Sitting Ducks",
@@ -7808,7 +7826,8 @@ window.CATALOG = [
     "id": "SittingDucks",
     "tags": [
       "kids"
-    ]
+    ],
+    "poster": "https://static.tvmaze.com/uploads/images/original_untouched/174/435441.jpg"
   },
   {
     "title": "ReBoot",
@@ -7816,7 +7835,8 @@ window.CATALOG = [
     "id": "reboot-complete-series",
     "tags": [
       "kids"
-    ]
+    ],
+    "poster": "https://static.tvmaze.com/uploads/images/original_untouched/9/22952.jpg"
   },
   {
     "title": "As Told by Ginger",
@@ -7824,7 +7844,8 @@ window.CATALOG = [
     "id": "astoldbygingercomplete",
     "tags": [
       "kids"
-    ]
+    ],
+    "poster": "https://static.tvmaze.com/uploads/images/original_untouched/494/1235414.jpg"
   },
   {
     "title": "6teen",
@@ -7832,6 +7853,7 @@ window.CATALOG = [
     "id": "6teen_2004_complete_series_202508",
     "tags": [
       "kids"
-    ]
+    ],
+    "poster": "https://static.tvmaze.com/uploads/images/original_untouched/61/152570.jpg"
   }
 ];
