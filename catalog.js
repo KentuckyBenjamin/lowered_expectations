@@ -7855,5 +7855,223 @@ window.CATALOG = [
       "kids"
     ],
     "poster": "https://static.tvmaze.com/uploads/images/original_untouched/61/152570.jpg"
+  },
+  {
+    "title": "Yan Can Cook",
+    "type": "series",
+    "id": "yan-can-cook-pbs-202608",
+    "tags": [
+      "cooking"
+    ],
+    "poster": "https://static.tvmaze.com/uploads/images/original_untouched/159/397714.jpg",
+    "year": "1982",
+    "description": "Martin Yan's PBS kitchen: fast knife work, big grins and Chinese home cooking."
+  },
+  {
+    "title": "The Frugal Gourmet",
+    "type": "series",
+    "id": "frugal-gourmet",
+    "tags": [
+      "cooking"
+    ],
+    "year": "1983",
+    "description": "Jeff Smith's PBS cooking show: 64 episodes of hearty, budget-minded meals."
+  },
+  {
+    "title": "Two Fat Ladies",
+    "type": "series",
+    "id": "twofatladies-completeseries",
+    "tags": [
+      "cooking"
+    ],
+    "poster": "https://static.tvmaze.com/uploads/images/original_untouched/42/106408.jpg",
+    "year": "1996",
+    "description": "Jennifer Paterson and Clarissa Dickson Wright ride a motorbike and sidecar around Britain, cooking with plenty of butter."
+  },
+  {
+    "title": "Easy Cookin' with Justin Wilson",
+    "type": "series",
+    "id": "americana-cooking-50s-2000s",
+    "tags": [
+      "cooking"
+    ],
+    "description": "The Cajun storyteller cooks gumbo, grits and everything in between. I gar-on-tee!",
+    "fileFilter": [
+      "Justin Wilson"
+    ]
+  },
+  {
+    "title": "Lucky Peach TV",
+    "type": "series",
+    "id": "LuckyPeachTVVideoArchive",
+    "tags": [
+      "cooking"
+    ],
+    "description": "Short videos from the food magazine Lucky Peach: chefs, kitchens and food science."
+  },
+  {
+    "title": "Julia Child: The French Chef & More",
+    "type": "series",
+    "id": "napoleons-chicken-the-french-chef-season-6-julia-child",
+    "tags": [
+      "cooking"
+    ],
+    "poster": "https://static.tvmaze.com/uploads/images/original_untouched/74/185347.jpg",
+    "year": "1963",
+    "description": "A handful of episodes from The French Chef, plus her later cooking tapes.",
+    "episodes": [
+      {
+        "id": "fish-filets-sylvestre-the-french-chef-season-3-julia-child",
+        "title": "Fish Filets Sylvestre"
+      },
+      {
+        "id": "napoleons-chicken-the-french-chef-season-6-julia-child",
+        "title": "Napoleon's Chicken"
+      },
+      {
+        "id": "the-french-chef-with-julia-child-madeleines-and-genoise-jelly-roll-1971",
+        "title": "Madeleines and Genoise Jelly Roll"
+      },
+      {
+        "id": "julia-child-more-company",
+        "title": "Julia Child & More Company"
+      },
+      {
+        "id": "julia-child-the-way-to-soups-salads-bread",
+        "title": "The Way to Soups Salads and Bread"
+      }
+    ]
+  },
+  {
+    "title": "Great Chefs",
+    "type": "series",
+    "id": "great-chefs-new-orleans-ii-1985",
+    "tags": [
+      "cooking"
+    ],
+    "description": "Restaurant chefs show off their signature dishes in these 80s and 90s specials.",
+    "episodes": [
+      {
+        "id": "great-chefs-new-orleans-ii-1985",
+        "title": "Great Chefs of New Orleans II"
+      },
+      {
+        "id": "great-chefs-mexican-madness",
+        "title": "Mexican Madness"
+      },
+      {
+        "id": "great-chefs-presents-chocolate-passion-1993",
+        "title": "Chocolate Passion"
+      }
+    ]
+  },
+  {
+    "title": "The Galloping Gourmet: Tearaway Soup and Fried Fish",
+    "type": "movie",
+    "id": "the-galloping-gourmet-tearaway-soup-and-fried-fish",
+    "tags": [
+      "cooking"
+    ],
+    "poster": "https://static.tvmaze.com/uploads/images/original_untouched/74/185444.jpg",
+    "description": "One episode of Graham Kerr's famously boozy, bounding cooking show."
+  },
+  {
+    "title": "Tampopo",
+    "type": "movie",
+    "id": "tampopo-1985",
+    "tags": [
+      "cooking",
+      "actually good"
+    ],
+    "year": "1985",
+    "description": "A truck driver helps a widow perfect her ramen shop, with food-obsessed side stories along the way."
+  },
+  {
+    "title": "The Joy of Painting",
+    "type": "series",
+    "id": "the-joy-painting-almost-hd",
+    "tags": [
+      "art",
+      "no talking please"
+    ],
+    "poster": "https://static.tvmaze.com/uploads/images/original_untouched/26/67173.jpg",
+    "year": "1983",
+    "description": "Bob Ross paints a whole landscape in half an hour. Happy little trees included."
+  },
+  {
+    "title": "Bob Ross: The Happy Painter",
+    "type": "movie",
+    "id": "BobRossTheHappyPainter",
+    "tags": [
+      "art"
+    ],
+    "description": "The PBS documentary about the man with the fan brush and the perm."
+  },
+  {
+    "title": "Art Attack",
+    "type": "series",
+    "id": "art-attack-videos-with-neil-buchanan-citv",
+    "tags": [
+      "art",
+      "kids"
+    ],
+    "poster": "https://static.tvmaze.com/uploads/images/original_untouched/479/1199845.jpg",
+    "year": "1996",
+    "description": "Neil Buchanan's big, messy art projects, from the UK VHS releases."
+  },
+  {
+    "title": "Art Attack: The Pilot",
+    "type": "movie",
+    "id": "art-attack-pilot-episode-1989",
+    "tags": [
+      "art",
+      "kids"
+    ],
+    "poster": "https://static.tvmaze.com/uploads/images/original_untouched/479/1199845.jpg",
+    "year": "1989",
+    "description": "Where Art Attack started: the 1989 pilot episode."
+  },
+  {
+    "title": "Ways of Seeing",
+    "type": "series",
+    "id": "WaysofSeeing",
+    "tags": [
+      "art"
+    ],
+    "poster": "https://static.tvmaze.com/uploads/images/original_untouched/43/108698.jpg",
+    "year": "1972",
+    "description": "John Berger's BBC series on how we look at paintings, nudes, possessions and ads."
+  },
+  {
+    "title": "Civilisation: Episode 1",
+    "type": "movie",
+    "id": "kenneth-clark-civilisation-episode-1_202405",
+    "tags": [
+      "art"
+    ],
+    "poster": "https://static.tvmaze.com/uploads/images/original_untouched/54/137410.jpg",
+    "year": "1969",
+    "description": "Kenneth Clark's landmark BBC history of Western art, starting at the beginning."
+  },
+  {
+    "title": "Mark Kistler's Imagination Station",
+    "type": "movie",
+    "id": "mark-kistlers-imagination-station",
+    "tags": [
+      "art",
+      "kids"
+    ],
+    "description": "Learn to draw in 3D with Mark Kistler."
+  },
+  {
+    "title": "Secret City: Seven Magic Words of Drawing",
+    "type": "movie",
+    "id": "TheVistaGroup-SecretCitySevenMagicWordsofDrawing1985",
+    "tags": [
+      "art",
+      "kids"
+    ],
+    "year": "1985",
+    "description": "Commander Mark teaches the seven magic words of drawing."
   }
 ];
