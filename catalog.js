@@ -1128,7 +1128,7 @@ window.CATALOG = [
   {
     "title": "My Little Pony: The Movie",
     "type": "movie",
-    "id": "mlpmovieg1",
+    "id": "my-little-pony-the-movie",
     "tags": [
       "kids",
       "villain era"
@@ -2022,18 +2022,6 @@ window.CATALOG = [
     "description": "Agent 86 Maxwell Smart, his shoe phone and the Cone of Silence versus KAOS. Missed it by that much. All five seasons."
   },
   {
-    "title": "Gilligan's Island",
-    "type": "series",
-    "id": "gilligans-island-complete-tv-series",
-    "tags": [
-      "goofballs",
-      "tv dinner"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w500/7PjIzzCh43hNU77C8oKLdL7XXge.jpg",
-    "year": "1964",
-    "description": "A three-hour tour, a castaway crew and a professor who can build anything except a boat. All three seasons plus the pilot."
-  },
-  {
     "title": "The Golden Girls",
     "type": "series",
     "id": "the-golden-girls-complete-480p-x264",
@@ -2397,7 +2385,7 @@ window.CATALOG = [
   {
     "title": "The Twilight Zone Season 1",
     "type": "series",
-    "id": "the-twilight-zone-1959-s-01-e-00-original-pilot",
+    "id": "the-twilight-zone-season-1",
     "tags": [
       "creature feature",
       "rainy window",
@@ -3154,7 +3142,7 @@ window.CATALOG = [
   {
     "title": "Hints, Allegations and Things Left Unsaid",
     "type": "music",
-    "id": "collective-soul-hints-allegations-and-things-left-unsaid",
+    "id": "hintsallegationsthingsleftunsaid",
     "tags": [
       "alt-rock radio"
     ],
@@ -4280,16 +4268,6 @@ window.CATALOG = [
     "poster": "https://coverartarchive.org/release/7e638a51-a1b1-4b96-a8af-2fbbaa45539a/8119844464-500.jpg"
   },
   {
-    "title": "Evil Empire",
-    "type": "music",
-    "id": "rage-against-the-machine-evil-empire-1996_2025",
-    "tags": [
-      "mosh pit"
-    ],
-    "artist": "Rage Against the Machine",
-    "poster": "https://coverartarchive.org/release/3de5d9e1-8ad3-4937-b0cc-42fbf1e93fe1/8251752071-500.jpg"
-  },
-  {
     "title": "Rage Against the Machine",
     "type": "music",
     "id": "rage-against-the-machine-rage-against-the-machine-1992_202510",
@@ -4527,7 +4505,7 @@ window.CATALOG = [
   {
     "title": "Purple",
     "type": "music",
-    "id": "11-kitchenware-candybars_202603",
+    "id": "purple-stp",
     "tags": [
       "alt-rock radio"
     ],
@@ -4697,7 +4675,7 @@ window.CATALOG = [
   {
     "title": "Beats, Rhymes & Life",
     "type": "music",
-    "id": "beats-rhymes-and-life-flac",
+    "id": "15-stressed-out-feat.-faith-evans",
     "tags": [
       "boom bap"
     ],

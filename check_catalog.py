@@ -28,6 +28,7 @@ No extra packages needed: uses only Python's standard library. Needs an internet
 connection; a full check of ~600 titles takes a few minutes.
 """
 import argparse
+import contextlib
 import csv
 import json
 import re
@@ -54,7 +55,7 @@ UA_BROWSER = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.3
 AUDIO_FILE = re.compile(r"\.(mp3|flac|ogg|oga|opus|m4a|aac|wav|aiff?)$", re.I)
 LOSSY_FILE = re.compile(r"\.(mp3|ogg|oga|opus|m4a|aac)$", re.I)
 SKIP_FILE = re.compile(r"(^|/)(__|\.)|spectrogram|_sample\b|\bsample\.", re.I)
-VIDEO_FORMAT = re.compile(r"matroska|mpeg4|h\.264|ogg video|avi|quicktime|webm|windows media|flash video|mpeg2|dv video", re.I)
+VIDEO_FORMAT = re.compile(r"matroska|mpeg4|h\.264|ogg video|avi|cinepa?ck|xvid|divx|quicktime|webm|windows media|flash video|mpeg2|dv video", re.I)
 SKIP_DIRS = re.compile(r"(^|/)(commercials?|promos?|trailers?|bumpers?)/", re.I)
 FRAGILE_AUDIO = re.compile(r"\.(m4a|aac)$", re.I)          # what broke Brooks & Dunn
 NO_CHROME_AUDIO = re.compile(r"\.aiff?$", re.I)
@@ -71,7 +72,8 @@ SECTIONS = [(WONT, "WON'T PLAY"), (MAYBE, "MAY NOT PLAY"), (POSTER, "POSTERS")]
 # ---------- network ----------
 def fetch(url, *, browser=False, head_bytes=None, timeout=20):
     """GET a URL; returns (status, content_type, body). Retries once on timeouts and busy servers."""
-    headers = {"User-Agent": UA_BROWSER if browser else UA_TOOL}
+    polite = "wikimedia.org" in urllib.parse.urlsplit(url).netloc.lower()
+    headers = {"User-Agent": UA_TOOL if polite or not browser else UA_BROWSER}
     if browser:
         headers["Accept"] = "image/avif,image/webp,image/*,*/*;q=0.8"
     if head_bytes:
@@ -80,13 +82,18 @@ def fetch(url, *, browser=False, head_bytes=None, timeout=20):
     for attempt in range(2):
         try:
             req = urllib.request.Request(url, headers=headers)
-            with urllib.request.urlopen(req, timeout=timeout) as res:
-                body = res.read(head_bytes) if head_bytes else res.read()
-                return res.status, (res.headers.get("Content-Type") or "").lower(), body
+            with (_wiki_lock if polite else contextlib.nullcontext()):
+                if polite:
+                    time.sleep(0.5)
+                with urllib.request.urlopen(req, timeout=timeout) as res:
+                    body = res.read(head_bytes) if head_bytes else res.read()
+                    return res.status, (res.headers.get("Content-Type") or "").lower(), body
         except urllib.error.HTTPError as exc:
             if exc.code in (429, 500, 502, 503, 504) and attempt == 0:
                 time.sleep(3)
                 continue
+            if exc.code == 429:
+                raise ConnectionError("the site is rate-limiting the check")
             return exc.code, (exc.headers.get("Content-Type") or "").lower() if exc.headers else "", b""
         except Exception as exc:  # timeout, DNS, connection reset, bad certificate...
             last = exc
@@ -96,6 +103,7 @@ def fetch(url, *, browser=False, head_bytes=None, timeout=20):
 
 
 _meta_cache, _meta_lock = {}, threading.Lock()
+_wiki_lock = threading.Lock()
 
 
 def archive_meta(ident):
@@ -142,7 +150,9 @@ def check_item(row):
                  "Search archive.org for another copy and replace the link.")]
     collections = {c.lower() for c in (md.get("collection") if isinstance(md.get("collection"), list)
                                        else [md.get("collection") or ""])}
-    if text(md.get("access-restricted-item")).lower() == "true" or collections & LENDING:
+    # Stream-only items (the Archive's console games) play in the browser; they just can't be downloaded.
+    restricted = text(md.get("access-restricted-item")).lower() == "true" and "stream_only" not in collections
+    if restricted or collections & LENDING:
         out.append((WONT, "restricted on the Archive (borrow-only), so it won't stream in the app",
                     "Look for an unrestricted copy on archive.org."))
     if not (meta.get("workable_servers") or meta.get("d1") or meta.get("server")):

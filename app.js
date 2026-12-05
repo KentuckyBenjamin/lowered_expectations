@@ -43,7 +43,7 @@
   }
 
   // Archive file formats that are video (used to find a series' episodes inside one item).
-  const VIDEO_FORMAT = /matroska|mpeg4|h\.264|ogg video|avi|quicktime|webm|windows media|flash video|mpeg2|dv video/i;
+  const VIDEO_FORMAT = /matroska|mpeg4|h\.264|ogg video|avi|cinepa?ck|xvid|divx|quicktime|webm|windows media|flash video|mpeg2|dv video/i;
 
   const TYPES = {
     movie: { label: "Movies", one: "Feature film", square: false },
