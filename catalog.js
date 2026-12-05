@@ -7655,5 +7655,205 @@ window.CATALOG = [
     "platform": "pico8",
     "source": "https://www.lexaloffle.com/bbs/?pid=walkeramiga-2",
     "embed": true
+  },
+  {
+    "title": "Sesame Street (Seasons and Pilot)",
+    "type": "series",
+    "id": "sesame-street-full-series-and-pilot",
+    "tags": [
+      "kids"
+    ]
+  },
+  {
+    "title": "Sesame Street: Seasons 1-5 (1969-1974)",
+    "type": "series",
+    "id": "select-sesame-street-episodes-season-1-to-5-1969-to-1974",
+    "tags": [
+      "kids"
+    ]
+  },
+  {
+    "title": "Pingu",
+    "type": "series",
+    "id": "Pingu_Season_1to6",
+    "tags": [
+      "kids"
+    ]
+  },
+  {
+    "title": "Thomas the Tank Engine & Friends Series 1-5",
+    "type": "series",
+    "id": "thomas-the-tank-engine-friends-the-complete-series-1-5-1984-98",
+    "tags": [
+      "kids"
+    ]
+  },
+  {
+    "title": "Allegra's Window",
+    "type": "series",
+    "id": "allegras-window-complete-series",
+    "tags": [
+      "kids"
+    ]
+  },
+  {
+    "title": "Little Bill",
+    "type": "series",
+    "id": "little-bill-complete-series",
+    "tags": [
+      "kids"
+    ]
+  },
+  {
+    "title": "Angelina Ballerina",
+    "type": "series",
+    "id": "angelina-ballerina-classic-complete-series",
+    "tags": [
+      "kids"
+    ]
+  },
+  {
+    "title": "JoJo's Circus",
+    "type": "series",
+    "id": "jojos-circus",
+    "tags": [
+      "kids"
+    ]
+  },
+  {
+    "title": "Theodore Tugboat",
+    "type": "series",
+    "id": "theodore-tugboat-1993",
+    "tags": [
+      "kids"
+    ]
+  },
+  {
+    "title": "Darkwing Duck",
+    "type": "series",
+    "id": "darkwing-duck-1991_202601",
+    "tags": [
+      "kids"
+    ]
+  },
+  {
+    "title": "TaleSpin",
+    "type": "series",
+    "id": "tale-spin-1990-complete-series",
+    "tags": [
+      "kids"
+    ]
+  },
+  {
+    "title": "Wacky Races",
+    "type": "series",
+    "id": "wacky-races-complete-series",
+    "tags": [
+      "kids"
+    ]
+  },
+  {
+    "title": "The Archie Show",
+    "type": "series",
+    "id": "The_Archie_Show_1968_Complete",
+    "tags": [
+      "kids"
+    ]
+  },
+  {
+    "title": "Peabody's Improbable History",
+    "type": "series",
+    "id": "peabody-complete-720-540",
+    "tags": [
+      "kids"
+    ]
+  },
+  {
+    "title": "Dudley Do-Right",
+    "type": "series",
+    "id": "dudley-do-right-complete-720-540",
+    "tags": [
+      "kids"
+    ]
+  },
+  {
+    "title": "Pac-Man",
+    "type": "series",
+    "id": "pac-man-complete-series-1982",
+    "tags": [
+      "kids"
+    ]
+  },
+  {
+    "title": "Rainbow Brite",
+    "type": "series",
+    "id": "rainbow-brite-complete-vhs-set",
+    "tags": [
+      "kids"
+    ]
+  },
+  {
+    "title": "Teen Titans",
+    "type": "series",
+    "id": "teen-titans-complete-series_202607_202607",
+    "tags": [
+      "kids"
+    ]
+  },
+  {
+    "title": "Chowder",
+    "type": "series",
+    "id": "chowder-the-complete-series_202606",
+    "tags": [
+      "kids"
+    ]
+  },
+  {
+    "title": "Atomic Betty",
+    "type": "series",
+    "id": "atomicbettycompleteseries",
+    "tags": [
+      "kids"
+    ]
+  },
+  {
+    "title": "Kid vs. Kat",
+    "type": "series",
+    "id": "kid-vs-kat-the-complete-series",
+    "tags": [
+      "kids"
+    ]
+  },
+  {
+    "title": "Sitting Ducks",
+    "type": "series",
+    "id": "SittingDucks",
+    "tags": [
+      "kids"
+    ]
+  },
+  {
+    "title": "ReBoot",
+    "type": "series",
+    "id": "reboot-complete-series",
+    "tags": [
+      "kids"
+    ]
+  },
+  {
+    "title": "As Told by Ginger",
+    "type": "series",
+    "id": "astoldbygingercomplete",
+    "tags": [
+      "kids"
+    ]
+  },
+  {
+    "title": "6teen",
+    "type": "series",
+    "id": "6teen_2004_complete_series_202508",
+    "tags": [
+      "kids"
+    ]
   }
 ];

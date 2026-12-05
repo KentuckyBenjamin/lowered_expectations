@@ -271,7 +271,7 @@
     const box = $("#tags");
     box.replaceChildren(
       ...["all", ...all].map((t) => el("button", {
-        class: "chip", type: "button",
+        class: "chip", type: "button", "data-tag": t,
         "aria-pressed": String((state.tag || "all") === t),
         onclick: () => { state.tag = t === "all" ? null : t; renderTags(); renderShelves(); },
       }, t === "all" ? "all tags" : t))
